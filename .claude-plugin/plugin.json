@@ -1,0 +1,10 @@
+{
+  "name": "tomi0-ai-plugin",
+  "version": "0.1.0",
+  "description": "Personal agents, skills, commands, MCP servers and workflows to speed up development.",
+  "author": {
+    "name": "tomi0"
+  },
+  "license": "MIT",
+  "keywords": ["productivity", "agents", "development"]
+}

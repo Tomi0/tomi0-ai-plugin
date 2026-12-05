@@ -1,0 +1,13 @@
+{
+  "name": "tomi0-marketplace",
+  "owner": {
+    "name": "tomi0"
+  },
+  "plugins": [
+    {
+      "name": "tomi0-ai-plugin",
+      "source": "./",
+      "description": "Personal agents, skills, commands, MCP servers and workflows to speed up development."
+    }
+  ]
+}

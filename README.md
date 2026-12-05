@@ -26,4 +26,19 @@ Every project ends up needing the same helpers: the same review checklist, the s
 
 ## Installation
 
-_Coming soon._ The plugin will be installable through the Claude Code plugin system (`/plugin`).
+From Claude Code, add this repo as a local marketplace and install the plugin:
+
+```
+/plugin marketplace add /path/to/tomi0-ai-plugin
+/plugin install tomi0-ai-plugin@tomi0-marketplace
+```
+
+## Structure
+
+```
+.claude-plugin/
+  plugin.json        # Plugin manifest
+  marketplace.json   # Local marketplace so the plugin can be installed
+agents/
+  developer.md       # General-purpose developer agent
+```
