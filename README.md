@@ -43,6 +43,8 @@ From Claude Code, add this repo as a local marketplace and install the plugin:
 agents/
   developer.md       # General-purpose developer agent
   reviewer.md        # Code reviewer that checks changes are correct
+commands/
+  implement.md       # /implement <issue>: develop, review and fix a GitHub issue
 skills/
   read-github-issue/ # Reads a GitHub issue by number and owner/repo
 ```
