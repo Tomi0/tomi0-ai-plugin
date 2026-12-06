@@ -41,4 +41,5 @@ From Claude Code, add this repo as a local marketplace and install the plugin:
   marketplace.json   # Local marketplace so the plugin can be installed
 agents/
   developer.md       # General-purpose developer agent
+  reviewer.md        # Code reviewer that checks changes are correct
 ```
