@@ -39,7 +39,18 @@ From Claude Code, add this repo as a local marketplace and install the plugin:
 .claude-plugin/
   plugin.json        # Plugin manifest
   marketplace.json   # Local marketplace so the plugin can be installed
+.mcp.json            # MCP servers (GitHub)
 agents/
   developer.md       # General-purpose developer agent
   reviewer.md        # Code reviewer that checks changes are correct
+skills/
+  read-github-issue/ # Reads a GitHub issue by number and owner/repo
+```
+
+## Configuration
+
+The GitHub MCP server needs a personal access token in your environment:
+
+```
+export GITHUB_PERSONAL_ACCESS_TOKEN=<your token>
 ```
