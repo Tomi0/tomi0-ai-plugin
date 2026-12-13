@@ -44,7 +44,7 @@ agents/
   developer.md       # General-purpose developer agent
   reviewer.md        # Code reviewer that checks changes are correct
 commands/
-  implement.md       # /implement <issue>: develop, review and fix a GitHub issue
+  implement.md       # /implement <issue>: branch, develop, review and fix a GitHub issue
 skills/
   read-github-issue/ # Reads a GitHub issue by number and owner/repo
 ```
